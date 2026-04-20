@@ -1,0 +1,379 @@
+2026-04-13 23:32:52 [INFO ] mediateca.Main - ======================================
+2026-04-13 23:32:52 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-13 23:32:52 [INFO ] mediateca.Main - ======================================
+2026-04-13 23:32:55 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-13 23:32:55 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-13 23:32:55 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-13 23:32:55 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-13 23:33:55 [INFO ] mediateca.controlador.MaterialDAO - Código generado: D002
+2026-04-13 23:33:57 [ERROR] mediateca.vista.FormularioAgregar - Error de formato numérico al agregar.
+java.lang.NumberFormatException: For input string: "2:07 min"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at mediateca.vista.FormularioAgregar.guardar(FormularioAgregar.java:163)
+	at mediateca.vista.FormularioAgregar.lambda$inicializar$1(FormularioAgregar.java:74)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6576)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3404)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6341)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2260)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4958)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2318)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4917)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4560)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4501)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2304)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2671)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:725)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:702)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:117)
+	at java.desktop/java.awt.WaitDispatchSupport$2.run(WaitDispatchSupport.java:187)
+	at java.desktop/java.awt.WaitDispatchSupport.enter(WaitDispatchSupport.java:229)
+	at java.desktop/java.awt.Dialog.show(Dialog.java:1051)
+	at java.desktop/java.awt.Component.show(Component.java:1690)
+	at java.desktop/java.awt.Component.setVisible(Component.java:1637)
+	at java.desktop/java.awt.Window.setVisible(Window.java:982)
+	at java.desktop/java.awt.Dialog.setVisible(Dialog.java:989)
+	at mediateca.vista.VentanaPrincipal.abrirFormularioAgregar(VentanaPrincipal.java:92)
+	at mediateca.vista.VentanaPrincipal.lambda$inicializarComponentes$0(VentanaPrincipal.java:71)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6576)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3404)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6341)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2260)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4958)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2318)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4917)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4560)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4501)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2304)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2671)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:725)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:702)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+2026-04-13 23:34:04 [INFO ] mediateca.controlador.MaterialDAO - Código generado: D002
+2026-04-13 23:34:06 [ERROR] mediateca.vista.FormularioAgregar - Error de formato numérico al agregar.
+java.lang.NumberFormatException: For input string: "2:07"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at mediateca.vista.FormularioAgregar.guardar(FormularioAgregar.java:163)
+	at mediateca.vista.FormularioAgregar.lambda$inicializar$1(FormularioAgregar.java:74)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6576)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3404)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6341)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2260)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4958)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2318)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4917)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4560)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4501)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2304)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2671)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:725)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:702)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:117)
+	at java.desktop/java.awt.WaitDispatchSupport$2.run(WaitDispatchSupport.java:187)
+	at java.desktop/java.awt.WaitDispatchSupport.enter(WaitDispatchSupport.java:229)
+	at java.desktop/java.awt.Dialog.show(Dialog.java:1051)
+	at java.desktop/java.awt.Component.show(Component.java:1690)
+	at java.desktop/java.awt.Component.setVisible(Component.java:1637)
+	at java.desktop/java.awt.Window.setVisible(Window.java:982)
+	at java.desktop/java.awt.Dialog.setVisible(Dialog.java:989)
+	at mediateca.vista.VentanaPrincipal.abrirFormularioAgregar(VentanaPrincipal.java:92)
+	at mediateca.vista.VentanaPrincipal.lambda$inicializarComponentes$0(VentanaPrincipal.java:71)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6576)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3404)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6341)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2260)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4958)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2318)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4917)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4560)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4501)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2304)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2671)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:725)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:702)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+2026-04-13 23:34:16 [INFO ] mediateca.controlador.MaterialDAO - Código generado: D002
+2026-04-13 23:34:59 [ERROR] mediateca.vista.FormularioAgregar - Error de formato numérico al agregar.
+java.lang.NumberFormatException: For input string: "2:07"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at mediateca.vista.FormularioAgregar.guardar(FormularioAgregar.java:163)
+	at mediateca.vista.FormularioAgregar.lambda$inicializar$1(FormularioAgregar.java:74)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6576)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3404)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6341)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2260)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4958)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2318)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4917)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4560)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4501)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2304)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2671)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:725)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:702)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:117)
+	at java.desktop/java.awt.WaitDispatchSupport$2.run(WaitDispatchSupport.java:187)
+	at java.desktop/java.awt.WaitDispatchSupport.enter(WaitDispatchSupport.java:229)
+	at java.desktop/java.awt.Dialog.show(Dialog.java:1051)
+	at java.desktop/java.awt.Component.show(Component.java:1690)
+	at java.desktop/java.awt.Component.setVisible(Component.java:1637)
+	at java.desktop/java.awt.Window.setVisible(Window.java:982)
+	at java.desktop/java.awt.Dialog.setVisible(Dialog.java:989)
+	at mediateca.vista.VentanaPrincipal.abrirFormularioAgregar(VentanaPrincipal.java:92)
+	at mediateca.vista.VentanaPrincipal.lambda$inicializarComponentes$0(VentanaPrincipal.java:71)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6576)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3404)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6341)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2260)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4958)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2318)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4917)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4560)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4501)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2304)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2671)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:725)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:702)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+2026-04-13 23:35:16 [INFO ] mediateca.controlador.MaterialDAO - Código generado: D002
+2026-04-13 23:35:17 [INFO ] mediateca.controlador.MaterialDAO - DVD agregado: D002
+2026-04-13 23:35:19 [INFO ] mediateca.vista.FormularioAgregar - Material guardado: D002 - Spider-man
+2026-04-13 23:35:19 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 5 registros.
+2026-04-13 23:35:19 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 5 registros.
+2026-04-13 23:35:51 [INFO ] mediateca.controlador.MaterialDAO - Modificado: CD001
+2026-04-13 23:35:53 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 5 registros.
+2026-04-13 23:35:53 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 5 registros.
+2026-04-13 23:36:01 [INFO ] mediateca.controlador.MaterialDAO - Búsqueda 'Spider-man': 1 resultados.
+2026-04-13 23:36:05 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 5 registros.
+2026-04-13 23:36:05 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 5 registros.
+2026-04-13 23:36:06 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 5 registros.
+2026-04-13 23:36:06 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 5 registros.
+2026-04-13 23:36:07 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 5 registros.
+2026-04-13 23:36:07 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 5 registros.
+2026-04-13 23:36:07 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 5 registros.
+2026-04-13 23:36:07 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 5 registros.
+2026-04-13 23:36:07 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 5 registros.
+2026-04-13 23:36:07 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 5 registros.
+2026-04-13 23:36:13 [INFO ] mediateca.controlador.MaterialDAO - Eliminado: CD001
+2026-04-13 23:36:15 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-13 23:36:15 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-13 23:36:19 [INFO ] mediateca.db.ConexionDB - Conexión cerrada correctamente.
+2026-04-13 23:36:19 [INFO ] mediateca.vista.VentanaPrincipal - Sistema cerrado.
+2026-04-13 23:38:40 [INFO ] mediateca.Main - ======================================
+2026-04-13 23:38:40 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-13 23:38:40 [INFO ] mediateca.Main - ======================================
+2026-04-13 23:38:41 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-13 23:38:41 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-13 23:38:41 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-13 23:38:41 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-13 23:40:05 [INFO ] mediateca.db.ConexionDB - Conexión cerrada correctamente.
+2026-04-13 23:40:05 [INFO ] mediateca.vista.VentanaPrincipal - Sistema cerrado.
+2026-04-16 21:58:39 [INFO ] mediateca.Main - ======================================
+2026-04-16 21:58:39 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-16 21:58:39 [INFO ] mediateca.Main - ======================================
+2026-04-16 21:58:44 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-16 21:58:45 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-16 21:58:45 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 21:58:45 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-16 21:59:07 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-16 21:59:07 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 21:59:15 [INFO ] mediateca.controlador.MaterialDAO - Eliminado: D001
+2026-04-16 21:59:17 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 3 registros.
+2026-04-16 21:59:17 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 3 registros.
+2026-04-16 22:09:42 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:09:42 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-16 22:09:42 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:10:54 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:10:54 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-16 22:10:54 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:10:54 [INFO ] mediateca.controlador.MaterialDAO - MaterialDAO inicializado.
+2026-04-16 22:10:55 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-16 22:10:55 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 3 materiales.
+2026-04-16 22:10:55 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 3 registros.
+2026-04-16 22:10:55 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-16 22:11:50 [INFO ] mediateca.controlador.MaterialDAO - Código generado: CD001 para tipo: CDAUDIO
+2026-04-16 22:11:52 [ERROR] mediateca.vista.FormularioAgregar - Error de formato numérico al agregar.
+java.lang.NumberFormatException: For input string: "2:00"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at mediateca.vista.FormularioAgregar.guardar(FormularioAgregar.java:156)
+	at mediateca.vista.FormularioAgregar.lambda$inicializar$1(FormularioAgregar.java:74)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6576)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3404)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6341)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2260)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4958)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2318)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4917)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4560)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4501)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2304)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2671)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:725)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:702)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:117)
+	at java.desktop/java.awt.WaitDispatchSupport$2.run(WaitDispatchSupport.java:187)
+	at java.desktop/java.awt.WaitDispatchSupport.enter(WaitDispatchSupport.java:229)
+	at java.desktop/java.awt.Dialog.show(Dialog.java:1051)
+	at java.desktop/java.awt.Component.show(Component.java:1690)
+	at java.desktop/java.awt.Component.setVisible(Component.java:1637)
+	at java.desktop/java.awt.Window.setVisible(Window.java:982)
+	at java.desktop/java.awt.Dialog.setVisible(Dialog.java:989)
+	at mediateca.vista.VentanaPrincipal.abrirFormularioAgregar(VentanaPrincipal.java:92)
+	at mediateca.vista.VentanaPrincipal.lambda$inicializarComponentes$0(VentanaPrincipal.java:71)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6576)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3404)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6341)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2260)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4958)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2318)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4917)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4560)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4501)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2304)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2671)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4790)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:725)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:702)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+2026-04-16 22:11:56 [INFO ] mediateca.controlador.MaterialDAO - Código generado: CD001 para tipo: CDAUDIO
+2026-04-16 22:11:57 [INFO ] mediateca.controlador.MaterialDAO - CDAudio agregado correctamente: CD001 - Duende
+2026-04-16 22:11:58 [INFO ] mediateca.vista.FormularioAgregar - Material guardado: CD001 - Duende
+2026-04-16 22:11:58 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 materiales.
+2026-04-16 22:11:58 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 22:12:48 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:12:48 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-16 22:12:48 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:12:49 [INFO ] mediateca.controlador.MaterialDAO - MaterialDAO inicializado.
+2026-04-16 22:12:50 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-16 22:12:50 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 materiales.
+2026-04-16 22:12:50 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 22:12:50 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-16 22:12:55 [INFO ] mediateca.db.ConexionDB - Conexión cerrada correctamente.
+2026-04-16 22:12:55 [INFO ] mediateca.vista.VentanaPrincipal - Sistema cerrado.
+2026-04-16 22:18:35 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:18:35 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-16 22:18:35 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:18:35 [INFO ] mediateca.controlador.MaterialDAO - MaterialDAO inicializado.
+2026-04-16 22:18:36 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-16 22:18:36 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 materiales.
+2026-04-16 22:18:36 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 22:18:36 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-16 22:29:28 [INFO ] mediateca.db.ConexionDB - Conexión cerrada correctamente.
+2026-04-16 22:29:28 [INFO ] mediateca.vista.VentanaPrincipal - Sistema cerrado.
+2026-04-16 22:30:06 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:30:06 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-16 22:30:06 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:30:07 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-16 22:30:07 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-16 22:30:07 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 22:30:07 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-16 22:31:00 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-16 22:31:00 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 22:40:43 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:40:43 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-16 22:40:43 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:40:44 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-16 22:40:44 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-16 22:40:44 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 22:40:44 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-16 22:42:29 [INFO ] mediateca.db.ConexionDB - Conexión cerrada correctamente.
+2026-04-16 22:42:29 [INFO ] mediateca.vista.VentanaPrincipal - Sistema cerrado.
+2026-04-16 22:42:50 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:42:50 [INFO ] mediateca.Main -   SISTEMA MEDIATECA - INICIANDO...   
+2026-04-16 22:42:50 [INFO ] mediateca.Main - ======================================
+2026-04-16 22:42:51 [INFO ] mediateca.db.ConexionDB - Conexión a la base de datos establecida correctamente.
+2026-04-16 22:42:51 [INFO ] mediateca.controlador.MaterialDAO - Listado obtenido: 4 registros.
+2026-04-16 22:42:51 [INFO ] mediateca.vista.VentanaPrincipal - Tabla actualizada: 4 registros.
+2026-04-16 22:42:51 [INFO ] mediateca.vista.VentanaPrincipal - Ventana principal iniciada.
+2026-04-16 22:45:07 [INFO ] mediateca.db.ConexionDB - Conexión cerrada correctamente.
+2026-04-16 22:45:07 [INFO ] mediateca.vista.VentanaPrincipal - Sistema cerrado.
